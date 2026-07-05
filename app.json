@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Rototech",
+    "slug": "rototech-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rototech",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "backgroundColor": "#fafaf9",
+    "icon": "./assets/logo-mark.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rototech.mobile"
+    },
+    "android": {
+      "package": "com.rototech.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/rototech-logo.png",
+          "imageWidth": 240,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
